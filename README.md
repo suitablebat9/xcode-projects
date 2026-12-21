@@ -13,3 +13,7 @@ Open the corresponding `.xcodeproj` in Xcode, choose its app scheme, and select 
 This repository contains project snapshots, not the original Git history.
 
 All three Debug schemes compiled for the iOS Simulator. App launch, physical hardware, and live services were not tested.
+
+## Prototypes
+
+- [Vehicle dashboard concept](Prototypes/) (documentation only).
