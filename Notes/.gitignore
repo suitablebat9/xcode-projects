@@ -1,0 +1,22 @@
+# Xcode user state and generated outputs
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcarchive
+*.ipa
+*.app
+*.dSYM
+# Local configuration and signing secrets
+.env
+.env.*
+*.local.xcconfig
+Secrets.swift
+LocalConfig.swift
+*.p12
+*.p8
+*.cer
+*.pem
+*.key
+*.mobileprovision
